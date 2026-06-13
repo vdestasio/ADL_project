@@ -1,0 +1,11 @@
+k,lr,final_test_loss,epochs,weights,metrics,optimizer
+16,0.0001,0.0153531723514199,10,model_k16_lr0.0001_optimizerAdam_epochs10_seed0.pth,metrics_k16_lr0.0001_optimizerAdam_epochs10_seed0.pt,Adam
+3,0.001,0.0414001957833766,10,model_k3_lr0.001_optimizerAdam_epochs10_seed0.pth,metrics_k3_lr0.001_optimizerAdam_epochs10_seed0.pt,Adam
+3,0.0001,0.0464986582279205,10,model_k3_lr0.0001_optimizerAdam_epochs10_seed0.pth,metrics_k3_lr0.0001_optimizerAdam_epochs10_seed0.pt,Adam
+8,0.001,0.0238604641228914,10,model_k8_lr0.001_optimizerAdam_epochs10_seed0.pth,metrics_k8_lr0.001_optimizerAdam_epochs10_seed0.pt,Adam
+8,0.0001,0.0263542316406965,10,model_k8_lr0.0001_optimizerAdam_epochs10_seed0.pth,metrics_k8_lr0.0001_optimizerAdam_epochs10_seed0.pt,Adam
+12,0.001,0.0175551937282085,10,model_k12_lr0.001_optimizerAdam_epochs10_seed0.pth,metrics_k12_lr0.001_optimizerAdam_epochs10_seed0.pt,Adam
+12,0.0001,0.0191988086163997,10,model_k12_lr0.0001_optimizerAdam_epochs10_seed0.pth,metrics_k12_lr0.0001_optimizerAdam_epochs10_seed0.pt,Adam
+16,0.001,0.0146266577392816,10,model_k16_lr0.001_optimizerAdam_epochs10_seed0.pth,metrics_k16_lr0.001_optimizerAdam_epochs10_seed0.pt,Adam
+32,0.001,0.009150780822336673,10,model_k32_lr0.001_optimizerAdam_epochs10_seed0.pth,metrics_k32_lr0.001_optimizerAdam_epochs10_seed0.pt,Adam
+32,0.0001,0.0071824553571641445,10,model_k32_lr0.0001_optimizerAdam_epochs10_seed0.pth,metrics_k32_lr0.0001_optimizerAdam_epochs10_seed0.pt,Adam

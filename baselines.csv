@@ -1,0 +1,3 @@
+k,lr,final_test_loss,epochs,weights,metrics,optimizer
+32,0.0001,0.005827124739438296,10,baseline_k32_lr0.0001_optimizerAdam_epochs10_seed0.pth,baseline_metrics_k32_lr0.0001_optimizerAdam_epochs10_seed0.pt,Adam
+32,0.0001,0.005827124739438296,10,baseline_k32_lr0.0001_optimizerAdam_epochs10_seed0.pth,baseline_metrics_k32_lr0.0001_optimizerAdam_epochs10_seed0.pt,Adam
